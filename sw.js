@@ -1,4 +1,4 @@
-const CACHE = 'siktan-202612090705';
+const CACHE = 'siktan-202612091313';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './apple-touch-icon.png'
