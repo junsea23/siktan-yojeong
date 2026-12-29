@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "ready": false,
   "skip_reason": "오늘 식단 없음",
   "pending": [],
@@ -10,5 +10,5 @@
     "calendar_ok": true
   },
   "text": "",
-  "generated": "2026-12-29 15:46"
+  "generated": "2026-12-30 00:42"
 }
